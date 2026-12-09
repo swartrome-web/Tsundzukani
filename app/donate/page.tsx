@@ -44,7 +44,7 @@ export default function DonationsSection() {
             <div className="h-full w-[49%] bg-[#0F2C5C] rounded-full" />
           </div>
           <p className="mt-2 text-xs text-slate-900 font-semibold">
-            R 24,350 raised of R50,000 goal • 49% • 73 donors • Updated Jul 2026
+            R 24,350 raised of R50,000 goal • 49% • 73 donors • Updated Nov 2026
           </p>
           <div className="mt-3 flex flex-wrap gap-2 text-[10px] font-bold text-slate-900">
             <span className="bg-white px-3 py-1 rounded-full border">💛 CSI Donations Section</span>
@@ -59,14 +59,14 @@ export default function DonationsSection() {
             <span className="text-red-500">❤️</span> Support 60 Children at NO785 Radium
           </h2>
           <p className="mt-2 text-sm text-slate-900 font-bold">SECURE • POPIA Safe</p>
-          <p className="text-xs text-slate-800 font-medium">NPC 2026/447870/08 | Tax 9167660290 | Capitec 2-to-sign | BR-02</p>
+          <p className="text-xs text-slate-800 font-medium">NPC 2026/447870/08 | Tax 9167660290 | Standard Bank 10290983744</p>
 
           <div className="mt-6 mx-auto max-w-3xl grid grid-cols-1 md:grid-cols-2 gap-3 text-left">
             <div className="bg-green-50 border-2 border-green-600 rounded-lg p-3 text-[11px] text-slate-900 font-bold">
-              ◎ VERIFIED: NPC 2026/447870/08, Tax 9167660290, 3 directors 2-to-sign
+              ◎ VERIFIED: NPC 2026/447870/08, Tax 9167660290, 3 directors 
             </div>
             <div className="bg-yellow-50 border-2 border-yellow-500 rounded-lg p-3 text-[11px] text-slate-900 font-bold">
-              ◉ BANK: Holder = FULL NPC name, EFT only - Letter Tue 02/09
+              ◉ BANK: Holder = TSUNDZUKANI EARLY CHILDHOOD AND AFTERCARE LEARNING CENTRE NPC, EFT ONLY
             </div>
           </div>
         </div>
@@ -96,7 +96,7 @@ export default function DonationsSection() {
             <p className="text-[#FFD93D] font-bold text-sm">Tier 2 - CSI Ready</p>
             <p className="text-xl font-extrabold mt-1 text-white">R50,000</p>
             <p className="mt-3 text-[11px] leading-tight text-white/90 font-medium">
-              Invoice INV-2026/447870/08/001 - Holder = NPC name - 2-to-sign
+              Invoice INV-2026/447870/08/001 - Holder = TSUNDZUKANI EARLY CHILDHOOD AND AFTERCARE LEARNING CENTRE NPC - 2-to-sign
             </p>
             <p className="mt-3 text-[9px] text-white/60">Ref: INV-2026-447870-08-001 + Name</p>
             <a href="/csi-proposal" className="mt-3 bg-white text-[#0F2C5C] px-8 py-3 rounded-full font-bold inline-flex items-center gap-2 hover:bg-[#FFD93D]">
@@ -119,13 +119,14 @@ export default function DonationsSection() {
           <div className="bg-white border-2 border-[#0F2C5C] rounded-xl p-5">
             <p className="font-bold text-sm flex gap-2 text-slate-900">🏛️ EFT / Bank Transfer - SECURE</p>
             <div className="mt-4 border-2 border-black rounded-lg p-4 text-xs leading-tight text-slate-900 bg-white font-medium">
-              <p><b>Holder:</b> TSUNDZUKANI ECD AND AFTERCARE LEARNING CENTRE NPC</p>
+              <p><b>Holder:</b> TSUNDZUKANI EARLY CHILDHOOD AND AFTERCARE LEARNING CENTRE NPC</p>
               <p><b>Reg:</b> 2026/447870/08</p>
-              <p><b>Bank:</b> Capitec Business</p>
-              <p className="bg-yellow-100 p-1 mt-1"><b>Acc No:</b> TO BE UPDATED TUE 02/09/2026 after BR-02</p>
-              <p className="bg-yellow-100 p-1"><b>Branch:</b> Universal 470010</p>
+              <p><b>Bank:</b> Standard Bank</p>
+              <p className="bg-yellow-100 p-1 mt-1"><b>Acc No:</b>10290983744</p>
+              <p className="bg-yellow-100 p-1"><b>Branch:</b> Polokwane</p>
+              <p className="bg-yellow-100 p-1"><b>Branch Code:</b> 051001</p>
               <p className="mt-2 bg-green-100 p-1"><b>Ref (SECURE):</b> Name/Company + Blog:Yes/No</p>
-              <p className="mt-2"><b>Control:</b> 3 directors, 2-to-sign, EFT only, R5k limit - BR-02/2026</p>
+              <p className="mt-2"><b>Control:</b> 3 directors, EFT only, R5k limit - BR-02/2026</p>
             </div>
             <button
               onClick={()=>navigator.clipboard.writeText('Holder: TSUNDZUKANI ECD AND AFTERCARE LEARNING CENTRE NPC\nReg: 2026/447870/08\nBank: Capitec Business\nBranch: 470010\nRef: Name/Company + Blog Yes/No')}
