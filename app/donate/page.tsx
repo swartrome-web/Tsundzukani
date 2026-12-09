@@ -96,7 +96,7 @@ export default function DonationsSection() {
             <p className="text-[#FFD93D] font-bold text-sm">Tier 2 - CSI Ready</p>
             <p className="text-xl font-extrabold mt-1 text-white">R50,000</p>
             <p className="mt-3 text-[11px] leading-tight text-white/90 font-medium">
-              Invoice INV-2026/447870/08/001 - Holder = TSUNDZUKANI EARLY CHILDHOOD AND AFTERCARE LEARNING CENTRE NPC - 2-to-sign
+              Invoice INV-2026/447870/08/001 - Holder = TSUNDZUKANI EARLY CHILDHOOD AND AFTERCARE LEARNING CENTRE NPC
             </p>
             <p className="mt-3 text-[9px] text-white/60">Ref: INV-2026-447870-08-001 + Name</p>
             <a href="/csi-proposal" className="mt-3 bg-white text-[#0F2C5C] px-8 py-3 rounded-full font-bold inline-flex items-center gap-2 hover:bg-[#FFD93D]">
@@ -114,7 +114,7 @@ export default function DonationsSection() {
 
         <p className="mt-6 text-center text-[10px] text-slate-900 font-bold">NPC 2026/447870/08 | NO785 Radium | compliance@tsundzukanicentre.co.za | BR-02 controls</p>
 
-        {/* EFT + QR - FIXED */}
+        {/* EFT - FIXED */}
         <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
           <div className="bg-white border-2 border-[#0F2C5C] rounded-xl p-5">
             <p className="font-bold text-sm flex gap-2 text-slate-900">🏛️ EFT / Bank Transfer - SECURE</p>
@@ -135,19 +135,6 @@ export default function DonationsSection() {
               📋 Copy Secure Banking Details
             </button>
           </div>
-
-          <div className="bg-white border-2 border-black rounded-xl p-5 text-center">
-            <p className="font-bold text-sm text-slate-900">QR - Secure</p>
-            <div className="mt-4 border-2 border-dashed border-black rounded-lg h-44 flex flex-col items-center justify-center bg-white">
-              <p className="text-[11px] text-slate-900 font-bold">QR Placeholder</p>
-              <p className="text-xs text-slate-800">capitec.com/pay/202644787008</p>
-              <p className="text-[9px] text-slate-700 mt-1 font-medium">Live after Tue - Ref auto-sanitized</p>
-            </div>
-            <div className="mt-4 bg-yellow-50 border border-yellow-400 rounded-lg p-3 text-left text-[10px] text-slate-900 font-medium">
-              <b>Tax Note:</b><br/>PBO Pending Ref PBO-2026/447870/08 - 18A retro to 09/06/2026 after approval - Ref secure = no fraud.
-            </div>
-          </div>
-        </div>
 
         {/* DONORS WALL - FIXED */}
         <div className="mt-16 text-center">
