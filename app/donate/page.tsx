@@ -1,9 +1,17 @@
 "use client"
-import { BadgeCheck, Clock, Building2, ShieldCheck, Landmark, Users, ArrowLeft, FileText, ExternalLink } from 'lucide-react';
-import { useState } from 'react';
-import Image from "next/image"
+import { FileText } from 'lucide-react';
 import BackHome from '@/components/BackHome'
 import Footer from '@/components/Footer'
+
+const BANK_DETAILS_TEXT = `Holder: TSUNDZUKANI EARLY CHILDHOOD DEVELOPMENT AND AFTERCARE LEARNING CENTRE NPC
+Reg: 2026/447870/08
+Bank: Standard Bank
+Account Type: MyMoBiz Current Account
+Account No: 10290983744
+Branch: Polokwane
+Branch Code: 051001
+SWIFT: SBZAZAJJ
+Ref: Name/Company + Blog:Yes/No`;
 
 export default function DonationsSection() {
   return (
@@ -37,7 +45,7 @@ export default function DonationsSection() {
           </div>
         </div>
 
-        {/* FUNDS RAISED - FIXED VISIBILITY */}
+        {/* FUNDS RAISED */}
         <div className="mt-6 bg-[#EFF6FF] rounded-xl p-4 border border-slate-200">
           <p className="font-bold text-[#0F2C5C] text-slate-900">Funds Raised So Far</p>
           <div className="mt-2 h-3 w-full bg-white rounded-full overflow-hidden border">
@@ -53,7 +61,7 @@ export default function DonationsSection() {
           </div>
         </div>
 
-        {/* SUPPORT 60 CHILDREN - FIXED */}
+        {/* SUPPORT 60 CHILDREN */}
         <div className="mt-12 text-center">
           <h2 className="text-2xl md:text-3xl font-bold text-[#0F2C5C] flex justify-center items-center gap-2 flex-wrap">
             <span className="text-red-500">❤️</span> Support 60 Children at NO785 Radium
@@ -63,15 +71,15 @@ export default function DonationsSection() {
 
           <div className="mt-6 mx-auto max-w-3xl grid grid-cols-1 md:grid-cols-2 gap-3 text-left">
             <div className="bg-green-50 border-2 border-green-600 rounded-lg p-3 text-[11px] text-slate-900 font-bold">
-              ◎ VERIFIED: NPC 2026/447870/08, Tax 9167660290, 3 directors 
+              ◎ VERIFIED: NPC 2026/447870/08, Tax 9167660290, 3 directors
             </div>
             <div className="bg-yellow-50 border-2 border-yellow-500 rounded-lg p-3 text-[11px] text-slate-900 font-bold">
-              ◉ BANK: Holder = TSUNDZUKANI EARLY CHILDHOOD AND AFTERCARE LEARNING CENTRE NPC, EFT ONLY
+              ◉ BANK: Holder = TSUNDZUKANI EARLY CHILDHOOD DEVELOPMENT AND AFTERCARE LEARNING CENTRE NPC, EFT ONLY
             </div>
           </div>
         </div>
 
-        {/* TIERS - FIXED VISIBILITY */}
+        {/* TIERS */}
         <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
           {/* Tier 1 */}
           <div className="bg-white border-2 border-[#FFD93D] rounded-xl p-5 relative">
@@ -96,7 +104,7 @@ export default function DonationsSection() {
             <p className="text-[#FFD93D] font-bold text-sm">Tier 2 - CSI Ready</p>
             <p className="text-xl font-extrabold mt-1 text-white">R50,000</p>
             <p className="mt-3 text-[11px] leading-tight text-white/90 font-medium">
-              Invoice INV-2026/447870/08/001 - Holder = TSUNDZUKANI EARLY CHILDHOOD AND AFTERCARE LEARNING CENTRE NPC
+              Invoice INV-2026/447870/08/001 - Holder = TSUNDZUKANI EARLY CHILDHOOD DEVELOPMENT AND AFTERCARE LEARNING CENTRE NPC
             </p>
             <p className="mt-3 text-[9px] text-white/60">Ref: INV-2026-447870-08-001 + Name</p>
             <a href="/csi-proposal" className="mt-3 bg-white text-[#0F2C5C] px-8 py-3 rounded-full font-bold inline-flex items-center gap-2 hover:bg-[#FFD93D]">
@@ -112,31 +120,44 @@ export default function DonationsSection() {
           </div>
         </div>
 
-        <p className="mt-6 text-center text-[10px] text-slate-900 font-bold">NPC 2026/447870/08 | NO785 Radium | compliance@tsundzukanicentre.co.za | BR-02 controls</p>
+        <p className="mt-6 text-center text-[10px] text-slate-900 font-bold">NPC 2026/447870/08 | NO785 Radium | compliance@tsundzukanicentre.co.za</p>
 
-        {/* EFT - FIXED */}
+        {/* EFT */}
         <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
           <div className="bg-white border-2 border-[#0F2C5C] rounded-xl p-5">
             <p className="font-bold text-sm flex gap-2 text-slate-900">🏛️ EFT / Bank Transfer - SECURE</p>
             <div className="mt-4 border-2 border-black rounded-lg p-4 text-xs leading-tight text-slate-900 bg-white font-medium">
-              <p><b>Holder:</b> TSUNDZUKANI EARLY CHILDHOOD AND AFTERCARE LEARNING CENTRE NPC</p>
+              <p><b>Holder:</b> TSUNDZUKANI EARLY CHILDHOOD DEVELOPMENT AND AFTERCARE LEARNING CENTRE NPC</p>
               <p><b>Reg:</b> 2026/447870/08</p>
               <p><b>Bank:</b> Standard Bank</p>
-              <p className="bg-yellow-100 p-1 mt-1"><b>Acc No:</b>10290983744</p>
+              <p><b>Account Type:</b> MyMoBiz Current Account</p>
+              <p className="bg-yellow-100 p-1 mt-1"><b>Acc No:</b> 10290983744</p>
               <p className="bg-yellow-100 p-1"><b>Branch:</b> Polokwane</p>
               <p className="bg-yellow-100 p-1"><b>Branch Code:</b> 051001</p>
+              <p className="bg-yellow-100 p-1"><b>SWIFT:</b> SBZAZAJJ</p>
               <p className="mt-2 bg-green-100 p-1"><b>Ref (SECURE):</b> Name/Company + Blog:Yes/No</p>
-              <p className="mt-2"><b>Control:</b> 3 directors, EFT only, R5k limit - BR-02/2026</p>
             </div>
             <button
-              onClick={()=>navigator.clipboard.writeText('Holder: TSUNDZUKANI ECD AND AFTERCARE LEARNING CENTRE NPC\nReg: 2026/447870/08\nBank: Capitec Business\nBranch: 470010\nRef: Name/Company + Blog Yes/No')}
+              onClick={()=>navigator.clipboard.writeText(BANK_DETAILS_TEXT)}
               className="mt-4 text-[11px] border-2 border-black px-4 py-2 rounded-full font-bold text-slate-900 bg-white hover:bg-slate-100"
             >
               📋 Copy Secure Banking Details
             </button>
           </div>
 
-        {/* DONORS WALL - FIXED */}
+          <div className="bg-[#0F2C5C] text-white rounded-xl p-5">
+            <p className="font-bold text-sm">How To Donate</p>
+            <ol className="mt-3 text-[12px] leading-relaxed list-decimal pl-4 space-y-2 text-white/90 font-medium">
+              <li>Open your banking app and add Tsundzukani as a beneficiary.</li>
+              <li>Enter Account No <b>10290983744</b>, Branch Code <b>051001</b>, Standard Bank.</li>
+              <li>Use Ref: <b>Your Name + Blog:Yes/No</b> — e.g. Thabo Blog:Yes</li>
+              <li>Send your donation and keep your proof of payment.</li>
+            </ol>
+            <p className="mt-4 text-[11px] text-white/70">Verified against Standard Bank letter, 01 December 2026. Branch: Polokwane.</p>
+          </div>
+        </div>
+
+        {/* DONORS WALL */}
         <div className="mt-16 text-center">
           <h3 className="text-xl font-bold text-[#0F2C5C]">Thank You to Our Donors Wall</h3>
           <div className="mt-4 flex flex-wrap justify-center gap-2">
