@@ -4,6 +4,8 @@ import { useState } from 'react';
 import BackHome from '@/components/BackHome'
 import Footer from '@/components/Footer'
 
+const BANK_HOLDER = 'TSUNDZUKANI EARLY CHILDHOOD DEVELOPMENT AND AFTERCARE LEARNING CENTRE NPC';
+
 function RedactedModal({ open, onClose }: { open: boolean, onClose: () => void }) {
   if (!open) return null;
   return (
@@ -20,7 +22,7 @@ function RedactedModal({ open, onClose }: { open: boolean, onClose: () => void }
             <p className="font-bold text-sm">COMPANIES AND INTELLECTUAL PROPERTY COMMISSION</p>
             <p className="text-[10px]">COR14.3 - CERTIFICATE OF INCORPORATION</p>
           </div>
-          <p><b>Enterprise Name:</b> TSUNDZUKANI EARLY CHILDHOOD DEVELOPMENT AND AFTERCARE LEARNING CENTRE NPC</p>
+          <p><b>Enterprise Name:</b> {BANK_HOLDER}</p>
           <p><b>Registration Number:</b> 2026 / 447870 / 08</p>
           <p><b>Enterprise Type:</b> Non Profit Company (NPC)</p>
           <p><b>Registration Date:</b> 09 / 06 / 2026</p>
@@ -58,7 +60,7 @@ export default function CompliancePage() {
 
         <div className="bg-[#0F2C5C] text-white p-6 sm:p-8 rounded-xl text-center">
           <h1 className="text-xl sm:text-3xl font-bold flex justify-center items-center gap-2 text-white flex-wrap">
-            <ShieldCheck className="text-green-400"/> Compliance Journey: 60% Verified, 40% In Progress
+            <ShieldCheck className="text-green-400"/> Compliance Journey: Verified & In Progress
           </h1>
           <p className="mt-2 text-white/90 font-medium text-sm">Honest. Auditable. Ready for CSI Due Diligence.</p>
           <p className="text-[10px] mt-3 opacity-70 font-mono text-white break-words">NPC 2026/447870/08 | Tax 9167660290 | NO785 Radium 0483 | 09/06/2026</p>
@@ -69,7 +71,7 @@ export default function CompliancePage() {
             <div className="flex-1">
               <p className="font-bold text-green-900 flex items-center gap-2 text-sm"><BadgeCheck size={18}/> NPC Certificate - VERIFIED</p>
               <p className="text-sm font-mono mt-1 text-slate-900 font-bold">2026/447870/08 - CIPC - In Business since 09/06/2026</p>
-              <p className="text-xs text-slate-800 font-medium mt-1">Name: TSUNDZUKANI EARLY CHILDHOOD DEVELOPMENT AND AFTERCARE LEARNING CENTRE</p>
+              <p className="text-xs text-slate-800 font-medium mt-1">Name: {BANK_HOLDER}</p>
               <div className="mt-3 bg-white border-2 border-black rounded-lg p-3">
                 <p className="text-[10px] font-bold text-slate-900 text-center">REDACTED CERT PREVIEW - TEXT ONLY - NO IMAGE NEEDED - POPIA SAFE</p>
                 <div className="mt-2 font-mono text-[10px] bg-slate-100 p-2 rounded border text-slate-900">
@@ -90,7 +92,15 @@ export default function CompliancePage() {
           <div className="border-2 border-green-600 bg-green-50 p-4 sm:p-5 rounded-xl">
             <p className="font-bold text-green-900 flex items-center gap-2 text-sm"><Users size={18}/> Board Members Listed - 3 Directors</p>
             <p className="text-sm mt-1 text-slate-900 font-bold">ODUTOLA Mirriam (Chair) | KGONOTHI Oniccah (Sec) | MANYEKE Maria (Treas)</p>
-            <p className="text-[10px] text-slate-800 font-medium mt-1 bg-white p-2 rounded border-2 border-black">POPIA: IDs redacted • Minutes 01/09/2026 • BR-01 to BR-04 signed • 3 signatories, 2-to-sign</p>
+            <p className="text-[10px] text-slate-800 font-medium mt-1 bg-white p-2 rounded border-2 border-black">POPIA: IDs redacted • Minutes 01/09/2026</p>
+          </div>
+
+          <div className="border-2 border-green-600 bg-green-50 p-4 sm:p-5 rounded-xl">
+            <p className="font-bold text-green-900 flex items-center gap-2 text-sm"><Landmark size={18}/> Bank Account - VERIFIED</p>
+            <p className="text-sm font-mono mt-1 text-slate-900 font-bold break-words">Holder: {BANK_HOLDER}</p>
+            <p className="text-xs text-slate-800 font-medium mt-1">Bank: Standard Bank | Account Type: MyMoBiz Current Account</p>
+            <p className="text-xs text-slate-800 font-medium">Acc: 10290983744 | Branch: Polokwane | Branch Code: 051001 | SWIFT: SBZAZAJJ</p>
+            <p className="text-xs text-slate-800 font-medium mt-1">Verified by Standard Bank letter dated 01 December 2026. Account opened 12 Nov 2026.</p>
           </div>
 
           <div className="border-2 border-yellow-400 bg-yellow-50 p-4 sm:p-5 rounded-xl">
@@ -103,12 +113,6 @@ export default function CompliancePage() {
             <p className="font-bold text-yellow-900 flex items-center gap-2 text-sm"><Building2 size={18}/> DSD Partial Care License - IN PROGRESS ⏳</p>
             <p className="text-sm mt-1 text-slate-900 font-bold">NO785 Ngobi Main Road, Radium - 60 children ages 2-5</p>
             <p className="text-xs text-slate-800 font-medium mt-1">Next: Form 11 + Form 16 at NW DSD • Health/Fire/Zoning Week 1 • Inspection Week 2</p>
-          </div>
-
-          <div className="border-2 border-blue-400 bg-blue-50 p-4 sm:p-5 rounded-xl">
-            <p className="font-bold text-blue-900 flex items-center gap-2 text-sm"><Landmark size={18}/> Bank Account - CAPITEC PLACEHOLDER</p>
-            <p className="text-sm font-mono mt-1 text-slate-900 font-bold break-words">Holder: TSUNDZUKANI ECD NPC (2026/447870/08) - NOT personal name</p>
-            <p className="text-xs text-slate-800 font-medium mt-1">Acc: To be updated not later than Oct 2026 after BR-02/2026 • 3 signatories, 2-to-sign, EFT only</p>
           </div>
         </div>
 
